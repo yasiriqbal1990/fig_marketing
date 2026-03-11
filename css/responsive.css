@@ -1,0 +1,400 @@
+/* ============================================================
+   FIG Marketing + Events — responsive.css
+   Breakpoints: 1200px | 992px | 768px | 576px | 480px
+   ============================================================ */
+
+/* ========================
+   Large Desktop: 1200px
+   ======================== */
+@media (max-width: 1200px) {
+  :root {
+    --section-pad: 80px;
+    --container: 100%;
+  }
+
+  .footer__top {
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 36px;
+  }
+
+  .about-snippet__image-accent {
+    width: 170px;
+    height: 170px;
+    right: -16px;
+  }
+
+  .instagram-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* ========================
+   Tablet Landscape: 992px
+   ======================== */
+@media (max-width: 992px) {
+  :root {
+    --nav-height: 70px;
+    --section-pad: 70px;
+  }
+
+  /* Nav */
+  .nav {
+    padding: 0 24px;
+  }
+
+  .nav__links {
+    display: none;
+  }
+
+  .nav__toggle {
+    display: flex;
+  }
+
+  /* .nav__drawer is controlled exclusively by the .open class (see style.css) */
+
+  /* Grids */
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .grid-4 {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  /* Stats */
+  .stats__inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  /* About snippet */
+  .about-snippet__image-wrap {
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .about-snippet__content {
+    padding-left: 0;
+  }
+
+  .about-snippet__badge {
+    left: 16px;
+  }
+
+  /* Portfolio grid */
+  .portfolio-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .portfolio-full-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Footer */
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  /* Services detail */
+  .service-detail__features {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact */
+  .contact-wrap {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .contact-form {
+    padding: 40px 32px;
+  }
+
+  /* CTA Banner */
+  .cta-banner__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-banner__text p {
+    max-width: 100%;
+  }
+
+  /* Instagram */
+  .instagram-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ========================
+   Tablet Portrait: 768px
+   ======================== */
+@media (max-width: 768px) {
+  :root {
+    --section-pad: 60px;
+  }
+
+  /* Hero */
+  .hero__content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero__label {
+    justify-content: center;
+  }
+
+  .hero__subtitle {
+    margin: 0 auto 40px;
+  }
+
+  .btn-group {
+    justify-content: center;
+  }
+
+  /* Stats */
+  .stats__inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat__number {
+    font-size: 2.8rem;
+  }
+
+  /* Grid 3 → 1 */
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Portfolio */
+  .portfolio-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .portfolio-full-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  /* Page hero */
+  .page-hero {
+    min-height: calc(340px + var(--nav-height));
+  }
+
+  /* Testimonials */
+  .testimonial__quote {
+    font-size: 1.2rem;
+  }
+
+  /* About snippet */
+  .about-snippet__image-main {
+    height: 380px;
+  }
+
+  .about-snippet__image-accent {
+    display: none;
+  }
+
+  .about-snippet__badge {
+    top: 20px;
+    left: 16px;
+  }
+
+  /* Team grid */
+  .grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Services */
+  .service-detail__image {
+    height: 360px;
+  }
+
+  .service-detail__number {
+    font-size: 5rem;
+  }
+
+  /* Form */
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 32px 24px;
+  }
+
+  /* Footer */
+  .footer__top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* ========================
+   Mobile: 576px
+   ======================== */
+@media (max-width: 576px) {
+  :root {
+    --section-pad: 48px;
+  }
+
+  /* Nav */
+  .nav {
+    padding: 0 16px;
+  }
+
+  .nav__logo {
+    height: 44px;
+  }
+
+  .nav__drawer {
+    padding: 32px 24px;
+  }
+
+  /* Hero */
+  .hero__scroll {
+    display: none;
+  }
+
+  /* Stats */
+  .stats__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat {
+    padding: 32px 20px;
+  }
+
+  .stat__number {
+    font-size: 2.4rem;
+  }
+
+  /* Portfolio grids */
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-full-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Instagram */
+  .instagram-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Team grid */
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    padding: 60px 0;
+  }
+
+  /* Footer */
+  .footer__social-link {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Page hero */
+  .page-hero {
+    min-height: calc(280px + var(--nav-height));
+  }
+
+  .breadcrumb {
+    display: none;
+  }
+
+  /* Filter bar */
+  .filter-bar {
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 7px 16px;
+    font-size: 0.66rem;
+  }
+
+  /* Section header spacing */
+  .section-header {
+    margin-bottom: 48px;
+  }
+}
+
+/* ========================
+   Small Mobile: 480px
+   ======================== */
+@media (max-width: 480px) {
+  .btn {
+    padding: 12px 28px;
+    font-size: 0.7rem;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info__item {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .team-card__image-wrap img {
+    height: 280px;
+  }
+
+  .testimonial__author {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer__bottom-links {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ========================
+   Print
+   ======================== */
+@media print {
+  .nav, .hero__scroll, .cta-banner, .footer__social,
+  .testimonial-dots, .filter-bar {
+    display: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  a {
+    color: var(--plum);
+  }
+}

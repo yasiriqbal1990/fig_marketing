@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore FIG Marketing + Events portfolio — corporate events, non-profit galas, brand campaigns, and social media projects across Austin, TX and beyond." />
+  <title>Portfolio | FIG Marketing + Events</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav nav--transparent">
+    <div class="nav__inner">
+      <a href="index.html">
+        <img src="images/logo.jpg" alt="FIG Marketing + Events" class="nav__logo" />
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="about.html"    class="nav__link">About</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="portfolio.html" class="nav__link active">Portfolio</a></li>
+        <li><a href="contact.html"  class="nav__link nav__cta">Contact Us</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__drawer">
+    <a href="index.html"    class="nav__link">Home</a>
+    <a href="about.html"    class="nav__link">About</a>
+    <a href="services.html" class="nav__link">Services</a>
+    <a href="portfolio.html" class="nav__link">Portfolio</a>
+    <a href="contact.html"  class="nav__link nav__cta">Contact Us</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero__bg" style="background-image: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1600&q=80');"></div>
+    <div class="page-hero__content">
+      <span class="page-hero__label">Our Work</span>
+      <h1 class="page-hero__title">Portfolio</h1>
+      <p class="page-hero__subtitle">A curated look at the events, campaigns, and social media projects that define our craft.</p>
+    </div>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M4 2l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+      <span>Portfolio</span>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal">Selected Projects</span>
+        <h2 class="section-title reveal delay-1">Work We're Proud Of</h2>
+        <div class="gold-line gold-line--center reveal delay-2"></div>
+        <p class="section-subtitle reveal delay-3">
+          From intimate non-profit fundraisers to national corporate conferences, explore the breadth and depth of what FIG can do for your brand.
+        </p>
+      </div>
+
+      <!-- FILTER BAR -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="events">Event Planning</button>
+        <button class="filter-btn" data-filter="marketing">Marketing &amp; PR</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+      </div>
+
+      <!-- PORTFOLIO GRID -->
+      <div class="portfolio-full-grid">
+
+        <div class="portfolio-card" data-category="events">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=80" alt="Corporate Annual Summit" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Event Planning</span>
+            <h3 class="portfolio-card__title">Corporate Annual Summit</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Event Planning</div>
+            <div class="portfolio-card__info-title">Corporate Annual Summit</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="events">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80" alt="Non-Profit Gala" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Event Planning</span>
+            <h3 class="portfolio-card__title">Annual Charity Gala</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Event Planning</div>
+            <div class="portfolio-card__info-title">Annual Charity Gala</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="marketing">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=700&q=80" alt="Brand Launch Campaign" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Marketing &amp; PR</span>
+            <h3 class="portfolio-card__title">Brand Launch Campaign</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Marketing &amp; PR</div>
+            <div class="portfolio-card__info-title">Brand Launch Campaign</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="events">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=700&q=80" alt="National Conference" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Event Planning</span>
+            <h3 class="portfolio-card__title">National Conference</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Event Planning</div>
+            <div class="portfolio-card__info-title">National Conference</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="social">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=700&q=80" alt="Social Media Rebrand" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Social Media</span>
+            <h3 class="portfolio-card__title">Social Media Rebrand</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Social Media</div>
+            <div class="portfolio-card__info-title">Social Media Rebrand</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="marketing">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="PR Campaign" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Marketing &amp; PR</span>
+            <h3 class="portfolio-card__title">Integrated PR Campaign</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Marketing &amp; PR</div>
+            <div class="portfolio-card__info-title">Integrated PR Campaign</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="events">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=700&q=80" alt="Executive Retreat" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Event Planning</span>
+            <h3 class="portfolio-card__title">Executive Leadership Retreat</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Event Planning</div>
+            <div class="portfolio-card__info-title">Executive Leadership Retreat</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="social">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=700&q=80" alt="Social Media Growth Campaign" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Social Media</span>
+            <h3 class="portfolio-card__title">Social Growth Strategy</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Social Media</div>
+            <div class="portfolio-card__info-title">Social Growth Strategy</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="marketing">
+          <img class="portfolio-card__image" src="https://images.unsplash.com/photo-1560439513-74b037a25d84?w=700&q=80" alt="Non-Profit Awareness Campaign" loading="lazy" />
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__cat">Marketing &amp; PR</span>
+            <h3 class="portfolio-card__title">Non-Profit Awareness Drive</h3>
+            <a href="#" class="btn btn-outline portfolio-card__btn" style="padding:10px 24px; font-size:0.68rem;">View Project</a>
+          </div>
+          <div class="portfolio-card__info">
+            <div class="portfolio-card__info-cat">Marketing &amp; PR</div>
+            <div class="portfolio-card__info-title">Non-Profit Awareness Drive</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL STRIP -->
+  <section class="section section--plum">
+    <div class="container text-center">
+      <span class="section-label reveal">Client Feedback</span>
+      <blockquote style="max-width:780px; margin:24px auto 0; font-family:var(--font-heading); font-size:clamp(1.3rem, 2.5vw, 1.9rem); font-style:italic; color:var(--white); line-height:1.7;" class="reveal delay-1">
+        "FIG Marketing + Events consistently delivers above and beyond. The results speak for themselves — our events have never been more successful."
+      </blockquote>
+      <div style="margin-top:32px; color:var(--gold); font-size:0.75rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase;" class="reveal delay-2">
+        — Austin Business Journal, Client Spotlight
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner__inner reveal">
+        <div class="cta-banner__text">
+          <h2>Ready to Start Your Project?</h2>
+          <p>Let's discuss how FIG can bring your vision to life — from first idea to flawless execution.</p>
+        </div>
+        <a href="contact.html" class="btn btn-gold" style="flex-shrink:0;">Let's Talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <img src="images/logo.jpg" alt="FIG Marketing + Events" class="footer__logo" />
+          <p class="footer__tagline">Comprehensive marketing, public relations, and event solutions for corporations and non-profits — locally and globally.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/figmarketingevents/" target="_blank" class="footer__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/figmarketingevents/" target="_blank" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" class="footer__social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"     class="footer__link">Home</a></li>
+            <li><a href="about.html"     class="footer__link">About Us</a></li>
+            <li><a href="services.html"  class="footer__link">Services</a></li>
+            <li><a href="portfolio.html" class="footer__link">Portfolio</a></li>
+            <li><a href="contact.html"   class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html" class="footer__link">Marketing &amp; PR</a></li>
+            <li><a href="services.html" class="footer__link">Event Planning</a></li>
+            <li><a href="services.html" class="footer__link">Social Media Management</a></li>
+            <li><a href="services.html" class="footer__link">Corporate Events</a></li>
+            <li><a href="services.html" class="footer__link">Non-Profit Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>1200 Guadalupe St<br>Austin, TX 78701</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.39 19a19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-2.89-8.37A2 2 0 0 1 4.48 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+            <span><a href="tel:+15127734840">(512) 773-4840</a></span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span><a href="mailto:lynley@figmarketingevents.com">lynley@figmarketingevents.com</a></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 FIG Marketing + Events, LLC. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
